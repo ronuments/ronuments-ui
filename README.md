@@ -83,3 +83,5 @@ This means:
 - ⚠️ Commercial use requires releasing your modifications under AGPL-3.0
 
 For commercial licensing options, contact: andreirata1998@gmail.com
+
+Test
